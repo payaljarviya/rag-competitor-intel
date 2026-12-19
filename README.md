@@ -2,6 +2,8 @@
 
 **Business Question:** Which competitors pose the greatest strategic threat — and where are the gaps in their offering we can exploit?
 
+> **The corpus in this project is synthetic**: 10 competitor documents written into the script itself. There are no real PDFs and no real competitor data. Retrieval uses **TF-IDF with cosine similarity**, not FAISS or neural embeddings, despite what an earlier version of the repo description said. The companies named are invented.
+
 [![Python](https://img.shields.io/badge/Python-3.8+-3776AB?style=flat&logo=python&logoColor=white)](https://python.org)
 [![scikit-learn](https://img.shields.io/badge/scikit--learn-TF--IDF-F7931E?style=flat&logo=scikit-learn&logoColor=white)](https://scikit-learn.org)
 [![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white)](https://pandas.pydata.org)
